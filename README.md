@@ -40,7 +40,8 @@ can be changed in the app.
 
 ## Windows executable
 
-The project folder may include `YTConvert.exe`. If using it, FFmpeg still needs to
+The packaged executable is `dist/YTConvert.exe`. It includes the Python runtime and
+Python dependencies, so Python does not need to be installed. FFmpeg still needs to
 be installed and available on `PATH`.
 
 ## Responsible use
